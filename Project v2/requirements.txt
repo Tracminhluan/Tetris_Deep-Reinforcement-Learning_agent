@@ -1,0 +1,4 @@
+numpy
+torch
+# pygame is optional for graphical rendering. Install it only if you want the Pygame window.
+pygame
